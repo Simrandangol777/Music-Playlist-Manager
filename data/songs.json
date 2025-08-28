@@ -1,0 +1,38 @@
+[
+    {
+        "title": "APT.",
+        "artist": "Rose and Bruno Mars",
+        "duration": 2.5,
+        "file": "music_files/ROS\u00c9 & Bruno Mars - APT. (Official Music Video).mp3"
+    },
+    {
+        "title": "The Lazy Song",
+        "artist": "Bruno Mars",
+        "duration": 3.2,
+        "file": "music_files/The Lazy Song.mp3"
+    },
+    {
+        "title": "August",
+        "artist": "Taylor Swift",
+        "duration": 4.2,
+        "file": "music_files/August.mp3"
+    },
+    {
+        "title": "Party in the U.S.A.",
+        "artist": "Miley Cyrus",
+        "duration": 3.3,
+        "file": "music_files/Party in the USA.mp3"
+    },
+    {
+        "title": "Sailor Song",
+        "artist": "Gigi Perez",
+        "duration": 3.3,
+        "file": "music_files/Sailor Song.mp3"
+    },
+    {
+        "title": "Love Story",
+        "artist": "Taylor Swift",
+        "duration": 3.4,
+        "file": "music_files/Love Story.mp3"
+    }
+]

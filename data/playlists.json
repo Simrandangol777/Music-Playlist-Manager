@@ -1,0 +1,178 @@
+{
+    "Taylor Swift": [
+        {
+            "title": "Birds of a feather",
+            "artist": "Billie Eilish",
+            "duration": 3.5
+        },
+        {
+            "title": "Blank Space",
+            "artist": "Taylor Swift",
+            "duration": 4.3
+        },
+        {
+            "title": "So High School",
+            "artist": "Taylor Swift",
+            "duration": 3.5
+        },
+        {
+            "title": "August",
+            "artist": "Taylor Swift",
+            "duration": 4.2
+        },
+        {
+            "title": "Blank Space",
+            "artist": "Taylor Swift",
+            "duration": 4.3,
+            "file": "music_files/Blank Space.mp3"
+        },
+        {
+            "title": "August",
+            "artist": "Taylor Swift",
+            "duration": 4.2,
+            "file": "music_files/August.mp3"
+        },
+        {
+            "title": "So High School",
+            "artist": "Taylor Swift",
+            "duration": 3.5,
+            "file": "music_files/So High School.mp3"
+        },
+        {
+            "title": "Sailor Song",
+            "artist": "Gigi Perez",
+            "duration": 3.3,
+            "file": "music_files/Sailor Song.mp3"
+        }
+    ],
+    "Bruno Mars": [
+        {
+            "title": "APT.",
+            "artist": "Rose and Bruno Mars",
+            "duration": 2.5
+        },
+        {
+            "title": "Die With A Smile",
+            "artist": "Lady Gaga, Bruno Mars",
+            "duration": 4.2
+        },
+        {
+            "title": "The Lazy Song",
+            "artist": "Bruno Mars",
+            "duration": 3.2
+        },
+        {
+            "title": "A Thousand Years",
+            "artist": "Christina Perri",
+            "duration": 4.4
+        }
+    ],
+    "Love": [
+        {
+            "title": "Birds of a feather",
+            "artist": "Billie Eilish",
+            "duration": 3.5
+        },
+        {
+            "title": "Die With A Smile",
+            "artist": "Lady Gaga, Bruno Mars",
+            "duration": 4.2
+        },
+        {
+            "title": "Blank Space",
+            "artist": "Taylor Swift",
+            "duration": 4.3
+        },
+        {
+            "title": "Baby",
+            "artist": "Justin Bieber",
+            "duration": 3.4
+        },
+        {
+            "title": "August",
+            "artist": "Taylor Swift",
+            "duration": 4.2
+        },
+        {
+            "title": "Only Love Can Hurt Like This",
+            "artist": "Paloma Faith",
+            "duration": 3.5
+        },
+        {
+            "title": "So High School",
+            "artist": "Taylor Swift",
+            "duration": 3.5
+        },
+        {
+            "title": "A Thousand Years",
+            "artist": "Christina Perri",
+            "duration": 4.4
+        },
+        {
+            "title": "Sailor Song",
+            "artist": "Gigi perez",
+            "duration": 3.3
+        },
+        {
+            "title": "Roar",
+            "artist": "Katy Perry",
+            "duration": 4.3
+        },
+        {
+            "title": "APT.",
+            "artist": "Rose and Bruno Mars",
+            "duration": 2.5,
+            "file": "music_files/ROS\u00c9 & Bruno Mars - APT. (Official Music Video).mp3"
+        }
+    ],
+    "my songs": [
+        {
+            "title": "Birds of a Feather",
+            "artist": "Billie Eilish",
+            "duration": 3.5,
+            "file": "music_files/birds of a feather.mp3"
+        },
+        {
+            "title": "The Lazy Song",
+            "artist": "Bruno Mars",
+            "duration": 3.2,
+            "file": "music_files/The Lazy Song.mp3"
+        },
+        {
+            "title": "Baby",
+            "artist": "Justin Bieber",
+            "duration": 3.4,
+            "file": "music_files/Baby.mp3"
+        },
+        {
+            "title": "Party in the U.S.A.",
+            "artist": "Miley Cyrus",
+            "duration": 3.3,
+            "file": "music_files/Party in the USA.mp3"
+        },
+        {
+            "title": "Sapphire",
+            "artist": "Ed Sheeran",
+            "duration": 3.0,
+            "file": "music_files/Sapphire.mp3"
+        },
+        {
+            "title": "Sailor Song",
+            "artist": "Gigi Perez",
+            "duration": 3.3,
+            "file": "music_files/Sailor Song.mp3"
+        },
+        {
+            "title": "APT.",
+            "artist": "Rose and Bruno Mars",
+            "duration": 2.5,
+            "file": "music_files/ROS\u00c9 & Bruno Mars - APT. (Official Music Video).mp3"
+        },
+        {
+            "title": "Love Story",
+            "artist": "Taylor Swift",
+            "duration": 3.4,
+            "file": "music_files/Love Story.mp3"
+        }
+    ]
+}
